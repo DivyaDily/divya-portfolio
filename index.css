@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  @apply bg-slate-100 text-slate-900 transition-colors duration-500;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.glass {
+  @apply border border-white/30 bg-white/20 backdrop-blur-xl shadow-glass dark:border-white/10 dark:bg-white/5;
+}
