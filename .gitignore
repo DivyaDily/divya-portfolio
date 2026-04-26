@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules
 client/node_modules
 server/node_modules
@@ -6,3 +7,29 @@ server/.env
 client/.env
 .DS_Store
 *.log
+=======
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+>>>>>>> 90b2da7ecd2436dc37ff67ca0e5346c4d6322b46
